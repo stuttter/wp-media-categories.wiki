@@ -1,0 +1,1 @@
+[WP Media Categories](https://wordpress.org/plugins/wp-media-categories/) · [Source](https://github.com/stuttter/wp-media-categories) · [Support](https://wordpress.org/support/plugin/wp-media-categories/)
